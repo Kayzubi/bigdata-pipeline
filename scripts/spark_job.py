@@ -1,3 +1,5 @@
+# spark_job.py - Basic PySpark job for the Big Data Pipeline project
+
 from pyspark.sql import SparkSession
 
 # Create a Spark session
